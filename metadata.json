@@ -1,0 +1,5 @@
+{
+  "name": "AI Code Reviewer & Auto-Corrector",
+  "description": "An interactive web application that allows developers to paste code, detect bugs, automatically correct errors, and receive improvement suggestions using AI. It supports over 10 programming languages and is designed to handle large codebases.",
+  "requestFramePermissions": []
+}
